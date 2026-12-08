@@ -1,8 +1,8 @@
 ## About Me
 
-Sitting on both sides of engineering and product strategy. 
+Sitting on both side of engineering and customer. 
 
-Both teach me something the other can't. 
+Each one teachs me something the other can't. 
  
 **Currently**: Strategy & Engineering at [Mycelia Foundation](https://www.myfound.org/en), Founder at [Phase](https://phaseapp.co/) 
 
