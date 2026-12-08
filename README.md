@@ -1,6 +1,6 @@
 ## About Me
 
-Sitting on both side of engineering and customer. 
+Sitting on both sides of engineering and customer. 
 
 Each one teachs me something the other can't. 
  
