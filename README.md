@@ -1,10 +1,6 @@
 ## About Me
 
-Sitting on both sides of engineering and customer. 
-
-Each one teachs me something the other can't. 
- 
-**Currently**: Software Engineer at [Mycelia Foundation](https://www.myfound.org/en), Founder at [Phase](https://phaseapp.co/) 
+**Currently**: Software Engineer at [Mycelia Foundation](https://www.myfound.org/en) and vibe coder outside work
 
 **Previously**:  Deployed Engineer at [Default](https://www.default.com/), Software Engineer at [Rockefeller Capital Management](https://www.rockco.com/), founding engineer at [Jutsu](https://jutsu.com), [Amalthea](https://amaltheafs.com/), [Mos](https://mos.com/), and President of [Blockchain Acceleration Foundation](https://www.blockchainacceleration.org/)
 
