@@ -2,7 +2,7 @@
 
 **Currently**: Software Engineer at [Mycelia Foundation](https://www.myfound.org/en)
 
-**Previously**:  Deployed Engineer at [Default](https://www.default.com/), Software Engineer at [Rockefeller Capital Management](https://www.rockco.com/), founding engineer at [Jutsu](https://jutsu.ai)
+**Previously**:  Deployed Engineer at [Default](https://www.default.com/), Software Engineer at [Rockefeller Capital Management](https://www.rockco.com/), and [Jutsu](https://jutsu.ai)
 
 ## What I'm Up To
 - Wiring the desert with digital infra at [Mycelia Foundation](https://www.myfound.org/en)
