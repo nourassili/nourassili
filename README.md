@@ -2,7 +2,7 @@
 
 **Currently**: Software Engineer at [Mycelia Foundation](https://www.myfound.org/en)
 
-**Previously**:  Deployed Engineer at [Default](https://www.default.com/), Software Engineer at [Rockefeller Capital Management](https://www.rockco.com/), founding engineer at [Jutsu](https://jutsu.ai), [Amalthea](https://amaltheafs.com/), [Mos](https://mos.com/), and President of [Blockchain Acceleration Foundation](https://www.blockchainacceleration.org/)
+**Previously**:  Deployed Engineer at [Default](https://www.default.com/), Software Engineer at [Rockefeller Capital Management](https://www.rockco.com/), founding engineer at [Jutsu](https://jutsu.ai), and [Amalthea](https://amaltheafs.com/)
 
 ## What I'm Up To
 - Wiring the desert with digital infra at [Mycelia Foundation](https://www.myfound.org/en)
