@@ -10,7 +10,7 @@ Each one teachs me something the other can't.
 
 ## What I'm Up To
 - Wiring the desert with digital infra at [Mycelia Foundation](https://www.myfound.org/en)
-- Hacking on different AI projects like [Phase](https://phaseapp.co/),[HyphaLayer](https://github.com/nourassili/hyphalayer)
+- Hacking on different AI projects like [Phase](https://phaseapp.co/), [HyphaLayer](https://github.com/nourassili/hyphalayer), and [Andy](https://github.com/nourassili/Andy)
   
 ## Tech Stack  
 
