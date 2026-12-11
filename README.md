@@ -1,11 +1,11 @@
 ## About Me
 
-**Currently**: Software Engineer at [Mycelia Foundation](https://www.myfound.org/en)
+**Currently**: Software Engineer at [Mycelia](https://www.myfound.org/en)
 
 **Previously**:  Software Engineer at [Default](https://www.default.com/), [Rockefeller](https://www.rockco.com/), and [Jutsu](https://jutsu.ai)
 
 ## What I'm Up To
-- Wiring the desert with digital infra at [Mycelia Foundation](https://www.myfound.org/en)
+- Wiring the desert with digital infra at [Mycelia](https://www.myfound.org/en)
 - Hacking on different AI projects like [Phase](https://phaseapp.co/), [Andy](https://github.com/nourassili/Andy), and [HyphaLayer](https://github.com/nourassili/hyphalayer),
   
 ## Tech Stack  
